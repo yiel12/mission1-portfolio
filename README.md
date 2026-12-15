@@ -58,7 +58,7 @@ mission1_portfolio/
 6. 배포가 완료되면 표시되는 URL을 README의 배포 URL 항목에 기록합니다.
 
 ## 배포 URL
-배포 후 실제 URL을 여기에 기록하세요.
+https://yiel12.github.io/mission1-portfolio
 
 ## 제출 전 확인
 - [ ] 데스크톱 화면 확인
